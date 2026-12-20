@@ -1,10 +1,10 @@
-#Quora Posts
+# Quora Posts
 
-About the Project
+# About the Project
 
 Quora Posts is a simple web application that allows users to create, view, edit, and delete posts.
 
-Features
+# Features :
 
 - Create new posts
 - View all posts
@@ -12,7 +12,7 @@ Features
 - Edit existing posts
 - Delete posts
 
-Technologies Used
+# Technologies Used
 
 - HTML
 - CSS
@@ -20,11 +20,11 @@ Technologies Used
 - Node.js
 - Express.js
 
-Project Type
+# Project Type
 
 Mini Project – Web Development
 
-How to Run
+# How to Run :
 
 1. Clone this repository.
 
@@ -40,7 +40,7 @@ How to Run
 
 5. Open "http://localhost:3000/posts" in your browser.
 
-Learning Outcomes
+# Learning Outcomes
 
 - Understanding CRUD operations.
 - Learning backend development.
